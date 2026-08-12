@@ -7,7 +7,7 @@
 
 A practical repository for learning and experimenting with **React Testing Library, Jest, and Vitest** through real-world testing scenarios and practical examples.
 
-The goal of this repository is to build a strong foundation in frontend testing before applying these concepts to more advanced scenarios such as **testing React Query and server state management**.
+The goal of this repository is to build a strong foundation in frontend testing before applying these concepts to more advanced scenarios such as **testing React Query and server-state management**.
 
 ---
 
@@ -22,26 +22,30 @@ The goal of this repository is to build a strong foundation in frontend testing 
 - Getting Help with Query Functions
 - Query Function Escape Hatches
 - Query Function Fallbacks
+- Testing Table Contents
+- Avoiding unnecessary `beforeEach`
+
+### React `act()`
+
+- Understanding the `act()` function
+- `act()` and React state updates
+- How React Testing Library handles `act()`
+- Using `act()` with React Testing Library
+- Understanding `act(...)` warnings
+- Handling asynchronous updates correctly
 
 ### Async Testing
 
-- `act(...)` warnings
 - Async/Await
 - Handling asynchronous updates
 - Understanding test failures caused by missing `act(...)`
+- Synchronizing assertions with UI updates
 
 ### Mocking
 
 - Jest Mock Functions
 - Mocking dependencies
 - Testing component behavior with mocked functions
-
-### Component Testing
-
-- Testing Table Contents
-- Querying elements based on user-facing information
-- Avoiding unnecessary `beforeEach`
-- Writing focused and maintainable tests
 
 ---
 
@@ -76,6 +80,8 @@ The goal of this repository is to build a strong foundation in frontend testing 
 - Build a strong foundation in frontend testing.
 - Learn how to write tests from the user's perspective.
 - Understand effective element querying strategies.
+- Understand React state updates during testing.
+- Learn when and why `act()` is required.
 - Practice asynchronous testing.
 - Learn mocking and test isolation.
 - Write maintainable and reliable tests.
