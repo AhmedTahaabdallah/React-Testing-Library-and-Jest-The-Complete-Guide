@@ -3,6 +3,7 @@
 ![React](https://img.shields.io/badge/React-19-blue)
 ![Jest](https://img.shields.io/badge/Jest-Latest-red)
 ![React%20Testing%20Library](https://img.shields.io/badge/React%20Testing%20Library-Latest-orange)
+![MSW](https://img.shields.io/badge/MSW-Latest-purple)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-success)
 
 A practical repository for learning and experimenting with **React Testing Library, Jest, and Vitest** through real-world testing scenarios and practical examples.
@@ -28,7 +29,6 @@ The goal of this repository is to build a strong foundation in frontend testing 
 ### React `act()`
 
 - Understanding the `act()` function
-- `act()` and React state updates
 - How React Testing Library handles `act()`
 - Using `act()` with React Testing Library
 - Understanding `act(...)` warnings
@@ -47,21 +47,31 @@ The goal of this repository is to build a strong foundation in frontend testing 
 - Mocking dependencies
 - Testing component behavior with mocked functions
 
+### Data Fetching & API Mocking
+
+- Mocking API Requests with MSW
+- Request Handlers
+- Testing Data Fetching
+- Inspecting Component State
+- Fake Routes
+- Reusable Mock Server Setup
+- Reusable `createServer` Function
+
 ---
 
 ## 🚧 Coming Soon
 
 - User Interactions with `userEvent`
 - Testing Forms
-- Testing Async Components
-- Testing API Calls
-- Mocking API Requests
+- Advanced Async Testing
+- Advanced API Mocking
 - Jest Advanced Features
 - Vitest
 - React Query Testing
 - Testing Custom Hooks
 - Integration Testing
 - Testing Best Practices
+- Performance Testing
 
 ---
 
@@ -71,6 +81,7 @@ The goal of this repository is to build a strong foundation in frontend testing 
 - React Testing Library
 - Jest
 - Vitest
+- MSW (Mock Service Worker)
 - JavaScript
 
 ---
@@ -83,6 +94,8 @@ The goal of this repository is to build a strong foundation in frontend testing 
 - Understand React state updates during testing.
 - Learn when and why `act()` is required.
 - Practice asynchronous testing.
+- Mock API requests without relying on real backend services.
+- Build reusable test infrastructure.
 - Learn mocking and test isolation.
 - Write maintainable and reliable tests.
 - Apply testing principles to real-world React applications.
